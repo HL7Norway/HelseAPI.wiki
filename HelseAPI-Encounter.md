@@ -5,9 +5,9 @@ KLADD!
 ## Mål
 
 Lage en HelseAPI Encounter basert på
-* Basisprofiler R4
-* IPA Encounter 
-* IPS Encounter (alt, eller et subsett av obligatorisk/must support)
+* Basisprofiler R4 (finnes ikke per dags dato)
+* IPA Encounter (alt, eller et subsett av obligatorisk/must support)
+* IPS Encounter (kladd i versjon 0.1.0)
 
 ## Bakgrunn/kladd:
 
