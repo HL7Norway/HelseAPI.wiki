@@ -13,7 +13,7 @@ Lage en HelseAPI Encounter basert på
 
 | Encounter       | IPS 0.1.0 | IPA 0.3.0 | US Core 3.1.0 | Argonaut DQ 1.0.2 | Basisprofil R4 | HelseAPI 0.? |
 |-----------------|-----------|-----------|---------------|-------------------|----------------|--------------|
-| identifier      | -         | -         | S 0..*        | -                 | -              | ?             |
+| identifier      | -         | -         | S 0..*        | -                 | -              | ?            |
 | status          | -         | S 1..1    | S 1..1        | -                 | -              | ?            |
 | class           | -         | S 1..1    | S 1..1        | -                 | -              | ?            |
 | type            | -         | S 0..*    | S 1..*        | -                 | -              | ?            |
@@ -23,6 +23,8 @@ Lage en HelseAPI Encounter basert på
 | reasonCode      | -         | -         | S 0..1        | -                 | -              | ?            |
 | hospitalization | -         | -         | S 0..1        | -                 | -              | ?            |
 | location        | -         | -         | S 0..*        | -                 | -              | ?            |
+
+**S** = *Must support*
 
 ## Kladding
 
