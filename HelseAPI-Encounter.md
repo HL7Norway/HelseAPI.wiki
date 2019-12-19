@@ -1,7 +1,5 @@
 # HelseAPI Encounter
 
-KLADD!
-
 ## Mål
 
 Lage en HelseAPI Encounter basert på
@@ -11,9 +9,9 @@ Lage en HelseAPI Encounter basert på
 * [Argonaut Data Query](http://fhir.org/guides/argonaut/r2/index.html) (Encounter finnes ikke)
 * [US Core](http://hl7.org/fhir/us/core/StructureDefinition-us-core-encounter.html)
 
-### Foreløpig mapping av krav
+### Foreløpig mapping
 
-| Encounter       | IPS 0.1.0 | IPA 0.3.0 | US Core 3.1.0 | Argonaut DQ 1.0.2 | Basisprofil R4 | HelseAPI 0.1 |
+| Encounter       | IPS 0.1.0 | IPA 0.3.0 | US Core 3.1.0 | Argonaut DQ 1.0.2 | Basisprofil R4 | HelseAPI 0.? |
 |-----------------|-----------|-----------|---------------|-------------------|----------------|--------------|
 | identifier      | -         | -         | S 0..*        | -                 | -              | ?             |
 | status          | -         | S 1..1    | S 1..1        | -                 | -              | ?            |
